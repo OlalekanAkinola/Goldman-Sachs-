@@ -22,9 +22,8 @@ This project looks at why Goldman Sachs can report stronger operating results wh
 | File | Purpose |
 |---|---|
 | [GoldmanSachs.ipynb](GoldmanSachs.ipynb) | Original notebook, calculations and saved charts |
-| [index.html](index.html) | Standalone dashboard with original notebook charts, performance period switching, peer valuation scenarios and implied ROTE sensitivity |
+| lekanakinola.com | Standalone dashboard with original notebook charts, performance period switching, peer valuation scenarios and implied ROTE sensitivity |
 
-Open `index.html` in a browser to explore the dashboard offline. To share it publicly, put the files at the root of your GitHub repository and enable GitHub Pages for that branch and folder.
 
 ## Methodology and sources
 
